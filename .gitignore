@@ -1,0 +1,22 @@
+# Maven
+target/
+*.class
+*.jar
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.kiro/
+
+# Secrets — do NOT commit API keys
+# application.properties is included but with placeholder values
+# Make sure to replace your actual API key before committing
+
+# OS
+.DS_Store
+Thumbs.db
